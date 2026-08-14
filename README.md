@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Fouad Dalloul</h1>
 
 <h3 align="center">
-Backend Developer | Artificial Intelligence Engineering Student
+Information Engineering Student (AI) | Backend Developer | Applied AI & Data Analysis
 </h3>
 
 <p align="center">
@@ -20,15 +20,15 @@ Backend Developer | Artificial Intelligence Engineering Student
 
 ## 👨‍💻 About Me
 
-- 🎓 Fifth-year **Information Technology Engineering** student at **Damascus University**.
-- 🤖 Specialized in **Artificial Intelligence**.
+- 🎓 Fifth-year **Information Technology Engineering** student at **Damascus University**, specializing in **Artificial Intelligence**.
 - 💻 Focused on **Backend Development** using Laravel, PHP, MySQL, and Redis.
 - ⚙️ Interested in scalable APIs, concurrency control, caching, queues, background jobs, and system performance.
-- 🧠 Experienced with Python, expert systems, search algorithms, and artificial intelligence fundamentals.
-- 🎮 Independently developed a physics-based paint simulation using Unity, C#, SPH, and GPU compute shaders.
-- 📈 Experienced in cryptocurrency markets and technical analysis since 2021.
-- 🌱 Currently strengthening my backend engineering, machine learning, deep learning, Linux, and software architecture skills.
-- 💼 Open to backend, software engineering, and AI internships or junior opportunities.
+- 🧠 Experienced with Python, expert systems, search algorithms, knowledge-based systems, and applied AI projects.
+- 🎮 Built and integrated a real-time GPU-based paint simulation using Unity, C#, HLSL Compute Shaders, and SPH-inspired fluid simulation.
+- 📊 Currently expanding my practical **Data Analysis** skills through hands-on work with analytical thinking, Excel, SQL, and Power BI.
+- 📈 Experienced in cryptocurrency market analysis and technical analysis.
+- 🌱 I learn best by building practical systems, testing ideas, and iterating on real projects.
+- 💼 Open to backend, software engineering, applied AI, and related internship or junior opportunities.
 
 ---
 
@@ -54,7 +54,7 @@ Backend Developer | Artificial Intelligence Engineering Student
   <img src="https://skillicons.dev/icons?i=git,github,linux,unity,vscode" alt="Tools and platforms">
 </p>
 
-### Computer Science and Artificial Intelligence
+### Computer Science & Applied AI
 
 - Data Structures and Algorithms
 - Object-Oriented Programming
@@ -86,75 +86,81 @@ A modular RESTful e-commerce backend designed with concurrency, reliability, and
 
 ---
 
-### 🎨 Physics-Based Paint Simulation Engine
+### 🎨 GPU SPH Painting Engine
 
-**Unity · C# · Compute Shaders · SPH · Custom Physics**
+**Unity · C# · HLSL · Compute Shaders · SPH · Custom Physics**
 
-An independently developed simulation of a swinging paint bucket drawing on a surface.
+A real-time academic simulation project built around a swinging paint bucket and a hybrid GPU paint pipeline.
 
-- Custom pendulum and rope physics
-- Verlet Integration and Position-Based Dynamics
-- SPH-based fluid simulation
-- GPU compute shaders and particle-buffer optimizations
-- Paint emission, collision, surface flow, and canvas rendering
-- Configurable simulation parameters and performance-focused development
+I handled the **primary implementation and later-stage system integration**, with contributions from teammates during development.
 
-🔗 **[View Repository](https://github.com/fouaddalloul1/Painting-Simulation-Engine)**
+- 3D GPU SPH particles for paint inside the bucket and moving through the air
+- 2D GPU surface film after paint impacts the canvas
+- Paint spreading, drying, rewetting, absorption, color mixing, layering, and edge runoff
+- Runtime-configurable bucket outlets
+- Rope and bucket dynamics
+- Paint and surface presets
+- Runtime controls, diagnostics, and saveable simulation profiles
 
----
-
-### 🧹 CleanCodeES — Python Code Quality Expert System
-
-**Python · AST · Experta · Rule-Based Artificial Intelligence**
-
-A knowledge-based system that analyzes Python source code without executing it and evaluates its quality using expert-system rules.
-
-- Python AST parsing and structured fact extraction
-- Experta facts and rule-based inference
-- Detection and classification of clean-code issues
-- Weighted penalties, category caps, and final cleanliness scoring
-- Analysis of functions, classes, variables, comments, error handling, and deep nesting
-- Structured reports containing issue severity, categories, rule confidence, and improvement suggestions
-- User interface for entering or loading Python code and reviewing analysis results
-
-🔗 **[View Repository](https://github.com/fouaddalloul1/CleanCodeES)**
+🔗 **[View Technical Showcase](https://github.com/fouaddalloul1/gpu-sph-painting-engine)**
 
 ---
 
-### 🎧 Digital Audio Processing Project
+### 🌸 Smart Flower Expert System
 
-**C# · Multimedia · Digital Audio Processing**
+**Python · Experta · A* · DFS · Heuristic Search · GUI**
 
-A university multimedia project co-developed with **Humam Daas**, focused on processing and working with digital audio using C#.
+A knowledge-based system for planning flower delivery and exhibition tasks using rule-based reasoning and state-space search.
 
-- Applied digital-audio and multimedia programming concepts
-- Worked collaboratively across the project’s main components
-- Implemented C# application logic and audio-processing functionality
-- Worked with audio data, playback, transformations, and related processing operations
+- Facts, rules, and expert-system inference with Experta
+- A* and DFS search
+- Heuristic evaluation and state-space exploration
+- Modular reasoning and planning logic
+- Graphical user interfaces for interacting with the system and visualizing workflow/results
 
-🔗 **[View Repository](https://github.com/fouaddalloul1/Digital-Audio-Processing-CSharp)**
+🔗 **[View Repository](https://github.com/fouaddalloul1/smart_flower)**
+
+---
+
+### 💣 Minesweeper — Java Swing Edition
+
+**Java · Swing · OOP · Serialization**
+
+A desktop Minesweeper game developed as an earlier university project and later cleaned up for public portfolio use.
+
+- Classic single-player gameplay
+- Local turn-based multiplayer for 2–8 players on the same computer
+- Multiple difficulty levels
+- Save/load and autosave support
+- Audio settings, themes, timer, and custom Swing interfaces
+
+🔗 **[View Repository](https://github.com/fouaddalloul1/Mines_Weeper)**
 
 ---
 
 ## 📚 Additional Projects
 
-### 🌸 Smart Flower Exhibition Planner
+### 🎧 Digital Audio Processing Project
 
-A modular expert system built with Python and Experta for robot flower-delivery planning using facts, rules, A*, DFS, heuristic search, and state-space exploration.
+**C# · Multimedia · Digital Audio Processing**
 
-🔗 **[View Repository](https://github.com/fouaddalloul1/smart_flower)**
+A university multimedia project co-developed with **Humam Daas**, focused on digital audio processing and application development in C#.
+
+🔗 **[View Repository](https://github.com/fouaddalloul1/Digital-Audio-Processing-CSharp)**
 
 ### 🧳 Tourism Application
 
-A Laravel tourism platform co-developed with **Humam Daas** for searching and booking accommodations and tourist activities.
+**Laravel · PHP · Web Development**
+
+A collaborative tourism platform for searching and booking accommodations and tourist activities.
 
 🔗 **[View Repository](https://github.com/Humamdaa/tourism_app)**
 
-### 💣 Minesweeper
+### 🧹 Clean Code Expert System — In Preparation
 
-A desktop Minesweeper game developed using Java and Java Swing, applying object-oriented programming and game-logic concepts.
+A Python/Experta expert-system project for evaluating clean-code quality, with a graphical user interface.
 
-🔗 **[View Repository](https://github.com/fouaddalloul1/Mines_Weeper)**
+> Repository and technical documentation are currently being prepared for public release.
 
 ---
 
@@ -177,22 +183,23 @@ A desktop Minesweeper game developed using Java and Java Swing, applying object-
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fouaddalloul1&layout=compact&hide_border=true&langs_count=8" alt="Most used languages">
 </p>
 
-> The language card reflects the code available in my public repositories and is not a direct measure of proficiency.
+> The language card reflects code available in public repositories and is not a direct measure of proficiency.
 
 ---
 
 ## 🤝 Open to Opportunities
 
-I am currently open to:
+I am currently interested in:
 
 - Backend Development Internships
 - Junior Laravel Backend Developer Roles
 - Software Engineering Internships
-- Python and Artificial Intelligence Internships
+- Applied AI / Python Internships
+- Data-oriented software and AI projects
 - Remote opportunities, while also remaining open to on-site roles
 
 ---
 
 <p align="center">
-  <b>Let's connect and build something useful.</b>
+  <b>Building practical systems, learning continuously, and documenting the journey.</b>
 </p>
